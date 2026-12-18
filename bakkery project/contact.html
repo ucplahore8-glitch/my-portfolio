@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweets by Nabeeg | Contact</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+    <header class="site-header">
+        <h1 class="logo">Sweets by Nabeeg</h1>
+        <nav class="light-nav">
+            <a href="index.html">Home</a>
+            <a href="media.html">Media &amp; Menu</a>
+            <a href="register.html">Order &amp; Register</a>
+            <a href="services.html">Services</a>
+            <a href="portfolio.html">Portfolio</a>
+            <a href="contact.html" class="active">Contact</a>
+        </nav>
+    </header>
+
+    <main class="contact-container">
+        <!-- About section (flexbox) -->
+        <section class="about">
+            <div class="about-text">
+                <h2>About Us</h2>
+                <p>Sweets by Nabeeg is a small Lahore bakery that bakes cakes, pastries and bread fresh every day using quality ingredients and no artificial preservatives.</p>
+                <p>We love making your special days sweeter. Send us a message for orders, questions or feedback and we will reply soon.</p>
+            </div>
+            <ul class="about-info">
+                <li><strong>Location:</strong> Lahore, Pakistan</li>
+                <li><strong>Hours:</strong> 9:00 AM - 10:00 PM</li>
+                <li><strong>Email:</strong> hello@sweetsbynabeeg.com</li>
+            </ul>
+        </section>
+
+        <!-- Contact form (grid) -->
+        <section class="form-section">
+            <h2>Send Us a Message</h2>
+            <form id="contact-form" novalidate>
+                <div class="form-grid">
+                    <div class="field">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" placeholder="Your name">
+                        <small class="msg" id="name-msg"></small>
+                    </div>
+
+                    <div class="field">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" placeholder="you@example.com">
+                        <small class="msg" id="email-msg"></small>
+                    </div>
+
+                    <div class="field full">
+                        <label for="subject">Subject</label>
+                        <select id="subject">
+                            <option value="order">Cake Order</option>
+                            <option value="question">General Question</option>
+                            <option value="feedback">Feedback</option>
+                        </select>
+                    </div>
+
+                    <div class="field full">
+                        <label for="message">Message</label>
+                        <textarea id="message" rows="5" placeholder="Write your message (at least 10 characters)"></textarea>
+                        <small class="msg" id="message-msg"></small>
+                        <small class="counter" id="counter">0 characters</small>
+                    </div>
+                </div>
+
+                <button type="submit" id="send-btn" disabled>Send Message</button>
+            </form>
+
+            <p id="success-box" class="success hidden">Thank you! Your message has been sent successfully.</p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Sweets by Nabeeg. All rights reserved.</p>
+    </footer>
+
+    <script src="contact.js"></script>
+</body>
+</html>

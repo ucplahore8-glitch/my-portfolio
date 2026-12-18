@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweets by Nabeeg | Order &amp; Register</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="register.css">
+</head>
+<body>
+    <header class="page-header">
+        <h1>Sweets by Nabeeg</h1>
+        <nav class="menu">
+            <a href="index.html">Home</a>
+            <a href="media.html">Media &amp; Menu</a>
+            <a href="register.html" class="active">Order &amp; Register</a>
+            <a href="services.html">Services</a>
+            <a href="portfolio.html">Portfolio</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main class="form-page">
+        <h2>Register &amp; Place Your Custom Order</h2>
+        <p>Please fill out the form below. Fields marked with an asterisk (*) are strictly required.</p>
+
+        <form action="#" method="post" enctype="multipart/form-data">
+            <fieldset>
+                <legend>Customer Details</legend>
+
+                <div class="field">
+                    <label class="req" for="fullname">Full Name</label>
+                    <input type="text" id="fullname" name="fullname" placeholder="Nabeeg Ahmad" required minlength="3" maxlength="30">
+                </div>
+
+                <div class="field">
+                    <label class="req" for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="nabeeg@example.com" required>
+                </div>
+
+                <div class="field">
+                    <label class="req" for="password">Account Password</label>
+                    <input type="password" id="password" name="password" required minlength="6" maxlength="20" placeholder="••••••••">
+                </div>
+
+                <div class="field">
+                    <label for="customer-id">System Customer ID (Read-Only)</label>
+                    <input type="text" id="customer-id" name="customer-id" value="SBN-2026-001" readonly>
+                </div>
+
+                <div class="field">
+                    <label for="membership">VIP Club Status (Disabled)</label>
+                    <input type="text" id="membership" name="membership" value="Standard Member" disabled>
+                </div>
+
+                <div class="field">
+                    <label for="website">Personal Website / Social Link</label>
+                    <input type="url" id="website" name="website" placeholder="https://instagram.com/nabeeg">
+                </div>
+
+                <div class="field">
+                    <label for="photo">Upload Sample Design Reference</label>
+                    <input type="file" id="photo" name="photo" accept="image/*">
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Order Specifications</legend>
+
+                <div class="field">
+                    <label for="cake">Select Item Category</label>
+                    <select id="cake" name="cake" required>
+                        <option value="" disabled selected>-- Select Your Favorite Treat --</option>
+                        <option value="chocolate">Belgian Chocolate Cake</option>
+                        <option value="vanilla">Vanilla Sponge Cake</option>
+                        <option value="redvelvet">Red Velvet Dream Cake</option>
+                        <option value="croissant">Butter Croissant Box</option>
+                    </select>
+                </div>
+
+                <div class="field">
+                    <label for="qty">Quantity (1 to 10)</label>
+                    <input type="number" id="qty" name="qty" min="1" max="10" value="1" required>
+                </div>
+
+                <div class="field">
+                    <label class="req" for="date">Delivery / Pickup Date</label>
+                    <input type="date" id="date" name="date" required>
+                </div>
+
+                <div class="field">
+                    <label for="time">Preferred Delivery Time</label>
+                    <input type="time" id="time" name="time" min="09:00" max="22:00">
+                </div>
+
+                <div class="field">
+                    <label for="sweet">Sweetness Preference Level (1 to 10)</label>
+                    <input type="range" id="sweet" name="sweet" min="1" max="10" value="5">
+                </div>
+
+                <div class="field">
+                    <label for="color">Custom Icing Color Theme</label>
+                    <input type="color" id="color" name="color" value="#e75480">
+                </div>
+
+                <div class="field">
+                    <span class="group-label">Serving Size</span>
+                    <div class="options">
+                        <label><input type="radio" name="size" value="1lb"> 1 lb</label>
+                        <label><input type="radio" name="size" value="2lb" checked> 2 lbs</label>
+                        <label><input type="radio" name="size" value="5lb"> 5 lbs</label>
+                    </div>
+                </div>
+
+                <div class="field">
+                    <span class="group-label">Dietary &amp; Add-ons</span>
+                    <div class="options">
+                        <label><input type="checkbox" name="extras" value="candles" checked> Birthday Candles</label>
+                        <label><input type="checkbox" name="extras" value="eggless"> Eggless Recipe</label>
+                        <label><input type="checkbox" name="extras" value="giftbox"> Premium Gift Box</label>
+                    </div>
+                </div>
+
+                <div class="field">
+                    <label for="message">Custom Message on Cake / Special Notes</label>
+                    <textarea id="message" name="message" rows="4" maxlength="150" placeholder="e.g. Happy Birthday Nabeeg!"></textarea>
+                </div>
+            </fieldset>
+
+            <div class="buttons">
+                <button type="submit">Submit Order Request</button>
+                <button type="reset" class="secondary">Reset Form</button>
+            </div>
+        </form>
+    </main>
+
+    <footer class="page-footer">
+        <p>&copy; 2026 Sweets by Nabeeg. All rights reserved.</p>
+    </footer>
+</body>
+</html>

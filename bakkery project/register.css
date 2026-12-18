@@ -1,0 +1,236 @@
+/* ==========================================================
+   REGISTER PAGE STYLESHEET - Sweets by Nabeeg
+   Practises: Attribute selectors, pseudo-classes (:hover, :focus, :valid, :invalid), pseudo-elements
+   ========================================================== */
+
+body {
+    margin: 0;
+    background-color: #fdf0f5;
+    color: #4a2a3a;
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+}
+
+.page-header {
+    background-color: #ffffff;
+    text-align: center;
+    padding: 20px 0 0 0;
+    border-bottom: 4px solid #e75480;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.page-header h1 {
+    margin: 0;
+    color: #e75480;
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+}
+
+.page-header > .menu {
+    margin-top: 12px;
+}
+
+.menu a {
+    display: inline-block;
+    padding: 10px 22px;
+    color: #4a2a3a;
+    text-decoration: none;
+    font-weight: 600;
+    border-bottom: 4px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.menu a:hover, .menu a.active {
+    color: #e75480;
+    border-bottom: 4px solid #e75480;
+}
+
+.form-page {
+    max-width: 720px;
+    margin: 30px auto;
+    padding: 30px 35px;
+    background-color: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 8px 25px rgba(231, 84, 128, 0.12);
+}
+
+.form-page h2 ~ p {
+    font-style: italic;
+    color: #7a5668;
+    margin-bottom: 25px;
+}
+
+fieldset {
+    border: 2px solid #f3b6cb;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    padding: 20px 25px;
+    background-color: #fff9fb;
+}
+
+fieldset > legend {
+    color: #e75480;
+    font-weight: 700;
+    padding: 0 12px;
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+}
+
+fieldset > legend::before {
+    content: "🎂 ";
+}
+
+form label {
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.field {
+    margin-bottom: 18px;
+}
+
+.field > label, .group-label {
+    display: block;
+    margin-bottom: 6px;
+    color: #5c3b4a;
+}
+
+label.req::after {
+    content: " *";
+    color: #d9232d;
+}
+
+.options label {
+    display: inline-block;
+    margin-right: 18px;
+    font-weight: normal;
+}
+
+/* Attribute Selectors */
+input[type="text"],
+input[type="password"],
+input[type="email"],
+input[type="url"],
+input[type="number"],
+input[type="date"],
+input[type="time"],
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #e2c2cd;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-size: 15px;
+    font-family: 'Poppins', sans-serif;
+    background-color: #fffdfd;
+    transition: all 0.3s ease;
+}
+
+input[type="file"] {
+    font-size: 14px;
+    padding: 8px;
+}
+
+input[type="color"] {
+    width: 70px;
+    height: 40px;
+    border: none;
+    cursor: pointer;
+    border-radius: 6px;
+    padding: 0;
+}
+
+input[type="range"] {
+    width: 100%;
+    accent-color: #e75480;
+}
+
+input[type="radio"], input[type="checkbox"] {
+    accent-color: #e75480;
+    width: 16px;
+    height: 16px;
+}
+
+input[readonly] {
+    background-color: #f2f2f2;
+    color: #666666;
+    border-color: #dcdcdc;
+}
+
+input[disabled] {
+    background-color: #e6e6e6;
+    color: #888888;
+    cursor: not-allowed;
+    border-color: #cccccc;
+}
+
+textarea {
+    resize: vertical;
+}
+
+/* Pseudo-classes (:hover, :focus, :valid, :invalid) */
+input:hover, select:hover, textarea:hover {
+    border-color: #e75480;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    background-color: #fff5f9;
+    border-color: #e75480;
+    box-shadow: 0 0 8px rgba(231, 84, 128, 0.4);
+}
+
+input:required:valid {
+    border-left: 5px solid #2e9e5b;
+}
+
+input:required:invalid {
+    border-left: 5px solid #d9232d;
+}
+
+.buttons {
+    text-align: center;
+    margin-top: 25px;
+}
+
+button {
+    padding: 12px 32px;
+    margin: 0 8px;
+    border: none;
+    border-radius: 25px;
+    background-color: #e75480;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(231, 84, 128, 0.3);
+}
+
+button:hover {
+    background-color: #c93a66;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(231, 84, 128, 0.4);
+}
+
+button.secondary {
+    background-color: #8a6a78;
+    box-shadow: 0 4px 12px rgba(138, 106, 120, 0.3);
+}
+
+button.secondary:hover {
+    background-color: #6f525e;
+}
+
+.page-footer {
+    background-color: #e75480;
+    color: #ffffff;
+    text-align: center;
+    padding: 18px;
+    margin-top: 40px;
+}
+
+.page-footer p {
+    margin: 0;
+}

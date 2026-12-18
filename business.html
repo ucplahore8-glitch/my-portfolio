@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apex Consulting | Concept Project</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
+html{scroll-behavior:smooth}
+body{color:#1f2937;line-height:1.6}
+a{text-decoration:none}
+header{position:sticky;top:0;z-index:50;background:#0b3d91;color:#fff;box-shadow:0 2px 12px rgba(0,0,0,.15)}
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 8%}
+.logo{font-size:22px;font-weight:700;color:#fff}
+.links{display:flex;gap:26px}
+.links a{color:#dbe7ff;transition:.3s}
+.links a:hover{color:#fff}
+.burger{display:none;background:none;border:0;color:#fff;font-size:28px;cursor:pointer}
+.btn{display:inline-block;background:#fff;color:#0b3d91;padding:14px 30px;border-radius:8px;font-weight:700;transition:.3s;border:0;cursor:pointer;font-size:16px}
+.btn:hover{background:#dbe7ff;transform:translateY(-3px)}
+.btn.dark{background:#0b3d91;color:#fff}
+.btn.dark:hover{background:#082d6b}
+.hero{padding:100px 8%;background:linear-gradient(120deg,rgba(11,61,145,.94),rgba(29,110,232,.88)),url('https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1400&q=70') center/cover;color:#fff}
+.hero h1{font-size:clamp(34px,5vw,52px);max-width:620px;line-height:1.15;margin-bottom:16px}
+.hero p{max-width:500px;margin-bottom:28px;opacity:.92;font-size:18px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:20px;padding:40px 8%;background:#f3f6fc;text-align:center}
+.stats b{display:block;font-size:34px;color:#0b3d91}
+section.pad{padding:70px 8%}
+h2{text-align:center;font-size:34px;color:#0b3d91;margin-bottom:10px}
+.sub{text-align:center;color:#64748b;margin-bottom:40px}
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}
+.s{border:1px solid #e5e7eb;border-radius:14px;padding:30px;transition:.3s;background:#fff}
+.s:hover{box-shadow:0 12px 28px rgba(0,0,0,.1);transform:translateY(-6px)}
+.s .ic{font-size:34px;margin-bottom:10px}
+.s h3{color:#0b3d91;margin-bottom:8px}
+.about{display:flex;flex-wrap:wrap;gap:40px;align-items:center;background:#f3f6fc}
+.about>div{flex:1;min-width:280px}
+.about h2{text-align:left}
+.about ul{list-style:none;margin-top:14px}
+.about li{padding:6px 0}
+.about li:before{content:"\2713";color:#16a34a;font-weight:700;margin-right:10px}
+.about .pic{height:300px;border-radius:18px;background:#1d6ee8 url('https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=70') center/cover}
+.contact{text-align:center}
+form{max-width:460px;margin:0 auto;display:grid;gap:14px}
+input,textarea{width:100%;padding:14px;border:1px solid #cbd5e1;border-radius:8px;font-size:15px}
+input:focus,textarea:focus{outline:2px solid #1d6ee8}
+#msg{min-height:24px;font-weight:600}
+footer{text-align:center;padding:24px;background:#0a2a63;color:#cbd5e1;font-size:14px}
+@media(max-width:720px){
+ .burger{display:block}
+ .links{display:none;position:absolute;top:100%;left:0;right:0;background:#0b3d91;flex-direction:column;padding:18px 8%;gap:16px}
+ .links.open{display:flex}
+ .hero{padding:70px 6%}
+ section.pad{padding:50px 6%}
+}
+</style>
+</head>
+<body>
+<header>
+ <nav>
+  <a class="logo" href="#home">Apex Consulting</a>
+  <button class="burger" id="burger" aria-label="Menu">&#9776;</button>
+  <div class="links" id="links">
+   <a href="#home">Home</a>
+   <a href="#services">Services</a>
+   <a href="#about">About</a>
+   <a href="#contact">Contact</a>
+  </div>
+ </nav>
+</header>
+
+<section class="hero" id="home">
+ <h1>Grow Your Business With Smart Strategy</h1>
+ <p>We help small businesses plan, market and scale with confidence.</p>
+ <a class="btn" href="#contact">Get a Free Quote</a>
+</section>
+
+<div class="stats">
+ <div><b data-n="250">0</b>Projects Done</div>
+ <div><b data-n="120">0</b>Happy Clients</div>
+ <div><b data-n="8">0</b>Years Experience</div>
+ <div><b data-n="24">0</b>Hour Support</div>
+</div>
+
+<section class="pad" id="services">
+ <h2>Our Services</h2>
+ <p class="sub">Everything your business needs to move forward.</p>
+ <div class="services">
+  <div class="s"><div class="ic">&#127919;</div><h3>Strategy</h3><p>Clear plans to reach your goals.</p></div>
+  <div class="s"><div class="ic">&#128226;</div><h3>Marketing</h3><p>Reach the right customers online.</p></div>
+  <div class="s"><div class="ic">&#129309;</div><h3>Support</h3><p>Ongoing help whenever you need it.</p></div>
+ </div>
+</section>
+
+<section class="pad about" id="about">
+ <div>
+  <h2>Why Choose Us</h2>
+  <p>We keep things simple: understand your goals, build a plan, and deliver results you can measure.</p>
+  <ul>
+   <li>Personal plan for every client</li>
+   <li>Clear pricing, no hidden fees</li>
+   <li>Fast replies and regular updates</li>
+  </ul>
+ </div>
+ <div class="pic" role="img" aria-label="Team meeting"></div>
+</section>
+
+<section class="pad contact" id="contact">
+ <h2>Contact Us</h2>
+ <p class="sub">Tell us about your business and we will reply soon.</p>
+ <form id="form" novalidate>
+  <input id="name" placeholder="Your name" required>
+  <input id="email" type="email" placeholder="Your email" required>
+  <textarea id="note" rows="4" placeholder="Message"></textarea>
+  <button class="btn dark" type="submit">Send Message</button>
+  <div id="msg"></div>
+ </form>
+</section>
+
+<footer>&copy; 2026 Apex Consulting | Concept project by Nabeeg Ahmad</footer>
+
+<script>
+var burger=document.getElementById('burger'),links=document.getElementById('links');
+burger.addEventListener('click',function(){links.classList.toggle('open')});
+links.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){links.classList.remove('open')})});
+document.getElementById('form').addEventListener('submit',function(e){
+ e.preventDefault();
+ var n=document.getElementById('name').value.trim(),m=document.getElementById('email').value.trim(),box=document.getElementById('msg');
+ if(!n||!/^\S+@\S+\.\S+$/.test(m)){box.style.color='#b91c1c';box.textContent='Please enter your name and a valid email.';return}
+ box.style.color='#15803d';box.textContent='Thanks, '+n+'! We will contact you soon.';
+ this.reset();
+});
+var done=false;
+function count(){
+ if(done)return;
+ var st=document.querySelector('.stats');
+ if(st.getBoundingClientRect().top<window.innerHeight){
+  done=true;
+  document.querySelectorAll('[data-n]').forEach(function(el){
+   var t=+el.dataset.n,c=0,step=Math.max(1,Math.ceil(t/50));
+   var id=setInterval(function(){c+=step;if(c>=t){c=t;clearInterval(id)}el.textContent=c+(t>=100?'+':'')},30);
+  });
+ }
+}
+window.addEventListener('scroll',count);count();
+</script>
+</body>
+</html>

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BrewBox Coffee | Concept Project</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
+html{scroll-behavior:smooth}
+body{background:#fffaf3;color:#2b1d12;line-height:1.6}
+a{text-decoration:none;color:inherit}
+header{position:sticky;top:0;z-index:50;background:rgba(255,250,243,.95);backdrop-filter:blur(8px);box-shadow:0 2px 14px rgba(0,0,0,.05)}
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 8%}
+.logo{font-size:24px;font-weight:700;color:#8b4a1c}
+.links{display:flex;gap:26px;align-items:center}
+.links a{font-weight:500;transition:.3s}
+.links a:hover{color:#8b4a1c}
+.burger{display:none;background:none;border:0;font-size:28px;cursor:pointer;color:#2b1d12}
+.btn{display:inline-block;background:#8b4a1c;color:#fff;padding:14px 30px;border-radius:30px;font-weight:600;transition:.3s;border:0;cursor:pointer;font-size:16px}
+.btn:hover{background:#5e3010;transform:translateY(-3px);box-shadow:0 8px 18px rgba(94,48,16,.3)}
+.hero{display:flex;flex-wrap:wrap;align-items:center;gap:40px;padding:70px 8%;background:linear-gradient(135deg,#f6e3cc,#fffaf3)}
+.hero .txt{flex:1;min-width:290px}
+.tag{display:inline-block;background:#fff;color:#8b4a1c;padding:6px 14px;border-radius:20px;font-size:14px;font-weight:600;margin-bottom:16px}
+h1{font-size:clamp(34px,5vw,54px);line-height:1.12;margin-bottom:16px}
+.hero p{color:#6b5444;margin-bottom:26px;max-width:480px}
+.hero .img{flex:1;min-width:290px;height:380px;border-radius:28px;background:#c08a5b url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80') center/cover;box-shadow:0 20px 40px rgba(94,48,16,.25)}
+section{padding:70px 8%}
+h2{font-size:34px;text-align:center;margin-bottom:10px}
+.sub{text-align:center;color:#6b5444;margin-bottom:40px}
+.features,.menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}
+.card{background:#fff;padding:30px;border-radius:18px;box-shadow:0 6px 22px rgba(0,0,0,.07);transition:.3s}
+.card:hover{transform:translateY(-6px);box-shadow:0 14px 30px rgba(0,0,0,.12)}
+.card .ic{font-size:34px;margin-bottom:10px}
+.card h3{color:#8b4a1c;margin-bottom:6px}
+.menu .item{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 6px 22px rgba(0,0,0,.07);transition:.3s}
+.menu .item:hover{transform:translateY(-6px)}
+.menu .pic{height:170px;background:linear-gradient(135deg,#c08a5b,#8b4a1c);display:flex;align-items:center;justify-content:center;font-size:64px}
+.menu .info{padding:20px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.menu .info b{display:block}
+.menu .info small{color:#6b5444}
+.price{color:#8b4a1c;font-weight:700;font-size:20px}
+#contact{background:#f6e3cc}
+form{max-width:480px;margin:0 auto;display:grid;gap:14px}
+input,textarea{width:100%;padding:14px;border:1px solid #dcc4a6;border-radius:10px;font-size:15px;background:#fff}
+input:focus,textarea:focus{outline:2px solid #8b4a1c}
+#msg{text-align:center;font-weight:600;min-height:24px}
+footer{text-align:center;padding:26px;background:#2b1d12;color:#e8d9c8;font-size:14px}
+@media(max-width:720px){
+ .burger{display:block}
+ .links{position:absolute;top:100%;left:0;right:0;background:#fffaf3;flex-direction:column;padding:20px 0;gap:18px;box-shadow:0 10px 20px rgba(0,0,0,.08);display:none}
+ .links.open{display:flex}
+ .hero .img{height:260px}
+ section{padding:50px 6%}
+}
+</style>
+</head>
+<body>
+<header>
+ <nav>
+  <a class="logo" href="#home">&#9749; BrewBox</a>
+  <button class="burger" id="burger" aria-label="Menu">&#9776;</button>
+  <div class="links" id="links">
+   <a href="#home">Home</a>
+   <a href="#why">Why Us</a>
+   <a href="#menu">Menu</a>
+   <a href="#contact">Contact</a>
+  </div>
+ </nav>
+</header>
+
+<section class="hero" id="home">
+ <div class="txt">
+  <span class="tag">Small-batch roasted</span>
+  <h1>Fresh Coffee, Delivered to Your Door</h1>
+  <p>Small-batch roasted beans, shipped within 24 hours. Taste the difference in every cup.</p>
+  <a class="btn" href="#menu">Order Now</a>
+ </div>
+ <div class="img" role="img" aria-label="Cup of coffee"></div>
+</section>
+
+<section id="why">
+ <h2>Why BrewBox?</h2>
+ <p class="sub">Coffee made the right way, from farm to cup.</p>
+ <div class="features">
+  <div class="card"><div class="ic">&#128293;</div><h3>Fresh Roasted</h3><p>Roasted every morning for peak flavor.</p></div>
+  <div class="card"><div class="ic">&#128666;</div><h3>Fast Delivery</h3><p>At your door within 24 hours.</p></div>
+  <div class="card"><div class="ic">&#127807;</div><h3>Fair Trade</h3><p>Ethically sourced from local farms.</p></div>
+ </div>
+</section>
+
+<section id="menu">
+ <h2>Our Favorites</h2>
+ <p class="sub">Pick your blend. Sample prices for this concept project.</p>
+ <div class="menu">
+  <div class="item"><div class="pic">&#9749;</div><div class="info"><div><b>House Blend</b><small>Smooth and balanced, 250g</small></div><span class="price">$12</span></div></div>
+  <div class="item"><div class="pic">&#129731;</div><div class="info"><div><b>Cold Brew Pack</b><small>Ready to drink, 6 bottles</small></div><span class="price">$18</span></div></div>
+  <div class="item"><div class="pic">&#127851;</div><div class="info"><div><b>Dark Roast</b><small>Bold and rich, 250g</small></div><span class="price">$14</span></div></div>
+ </div>
+</section>
+
+<section id="contact">
+ <h2>Place an Order</h2>
+ <p class="sub">Leave your details and we will get back to you.</p>
+ <form id="form" novalidate>
+  <input id="name" placeholder="Your name" required>
+  <input id="email" type="email" placeholder="Your email" required>
+  <textarea id="note" rows="4" placeholder="What would you like to order?"></textarea>
+  <button class="btn" type="submit">Send Order</button>
+  <div id="msg"></div>
+ </form>
+</section>
+
+<footer>&copy; 2026 BrewBox | Concept project by Nabeeg Ahmad</footer>
+
+<script>
+var burger=document.getElementById('burger'),links=document.getElementById('links');
+burger.addEventListener('click',function(){links.classList.toggle('open')});
+links.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){links.classList.remove('open')})});
+document.getElementById('form').addEventListener('submit',function(e){
+ e.preventDefault();
+ var n=document.getElementById('name').value.trim(),m=document.getElementById('email').value.trim(),box=document.getElementById('msg');
+ if(!n||!/^\S+@\S+\.\S+$/.test(m)){box.style.color='#b91c1c';box.textContent='Please enter your name and a valid email.';return}
+ box.style.color='#15803d';box.textContent='Thank you, '+n+'! Your order request was received.';
+ this.reset();
+});
+</script>
+</body>
+</html>
